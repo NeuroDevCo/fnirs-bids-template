@@ -1,4 +1,6 @@
-﻿
+# fnirs-bids-template
+
+A template repository for BIDS data for fNIRS experiments in newborns.﻿
 
 References
 ----------
