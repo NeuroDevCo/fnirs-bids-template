@@ -1,0 +1,20 @@
+[project]
+name = "ssp-newborns-fnirs-words-data"
+version = "0.1.0"
+description = "Data from the SSP study in newborns using fNIRS in BIDS format."
+authors = [
+  {name = "Gonzalo García-Castro", email = "gonzalo.garcia@sjd.es"},
+  {name = "Chiara Santolin", email = "chiara.santolin@sjd.es"},
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "h5py>=3.15.1",
+    "mne>=1.10.2",
+    "mne-bids>=0.17.0",
+    "ruff>=0.14.4",
+]
+
+
+[tool.project]
+task = "words"

@@ -1,0 +1,12 @@
+{
+    "Name": "fnirs-bids-data-template",
+    "BIDSVersion": "1.7.0",
+    "DatasetType": "raw",
+    "GeneratedBy": [
+        {
+            "Name": "MNE-BIDS",
+            "Version": "0.17.0",
+            "CodeURL": "https://mne.tools/mne-bids/"
+        }
+    ]
+}

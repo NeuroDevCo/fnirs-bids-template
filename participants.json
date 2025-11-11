@@ -1,0 +1,92 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "pilot": {
+        "Description": "Is this participant a pilot partcicipant?"
+    },
+    "is_valid": {
+        "Description": "Should this participant be included in data analyses?"
+    },
+    "stim_list": {
+        "Description": "Which stimuli list was this participant presented with?"
+    },
+    "age": {
+        "Description": "Age of the participant at time of testing",
+        "Units": "hours"
+    },
+    "sex": {
+        "Description": "Sex assigned to the participant at birth",
+        "Levels": {
+            "F": "female",
+            "M": "male",
+            "O": "other"
+        }
+    },
+    "head_cicumference": {
+        "Description": "Participant's head circumference",
+        "Units": "cm"
+    },
+    "cap_size": {
+        "Description": "Size of th cap used for data recording",
+        "Units": "cm"
+    },
+    "delivery_type": {
+        "Description": "Type of delivery",
+        "Levels": {
+            "Eutocic": "vaginal birth",
+            "C-section": "cesarean section"
+        }
+    },
+    "weight": {
+        "Description": "Body weight of the participant at birth",
+        "Units": "g"
+    },
+    "gestation_weeks": {
+        "Description": "Number of gestational weeks until birth",
+        "Units": "weeks"
+    },
+    "apgar_1": {
+        "Description": "Apgar score of the participant 1 min after birth",
+        "Units": "points"
+    },
+    "apgar_2": {
+        "Description": "Apgar score of the participant 5 min after birth",
+        "Units": "points"
+    },
+    "apgar_3": {
+        "Description": "Apgar score of the participant 10 min after birth",
+        "Units": "points"
+    },
+    "lang_1": {
+        "Description": "First language"
+    },
+    "lang_1_exp": {
+        "Description": "First language exposure",
+        "Units": "percentage"
+    },
+    "lang_2": {
+        "Description": "Second language (if any)"
+    },
+    "lang_2_exp": {
+        "Description": "Second language exposure",
+        "Units": "percentage"
+    },
+    "lang_3": {
+        "Description": "Third language (if any)"
+    },
+    "lang_3_exp": {
+        "Description": "Third language exposure",
+        "Units": "percentage"
+    },
+    "lang_4": {
+        "Description": "Fourth language (if any)"
+    },
+    "lang_4_exp": {
+        "Description": "Fourth language exposure",
+        "Units": "percentage"
+    },
+    "comments": {
+        "Description": "Additional comments about the recording session"
+    }
+}
