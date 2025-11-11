@@ -3,12 +3,7 @@
 from pathlib import Path
 from tomllib import load
 from mne.io import read_raw_snirf
-from mne_bids import (
-    BIDSPath,
-    make_dataset_description,
-    write_raw_bids,
-    anonymize_dataset,
-)
+from mne_bids import BIDSPath, make_dataset_description, write_raw_bids
 
 
 def convert(file: Path, subject: str = None):
